@@ -7,6 +7,12 @@ LINE = (
     "kite with anxiety, and chose a new life in the next postcode."
 )
 
+# The umbrella's statement, for the record:
+# - Denial first: vanishing is rebranded as a deliberate departure.
+# - One raindrop is enough; courage was never in the spec.
+# - A kite with anxiety explains every umbrella ever lost to wind.
+# - A new life in the next postcode gives the escape a destination.
+
 
 def main() -> None:
     assert 1 <= len(LINE) <= 280
